@@ -1,0 +1,13 @@
+# Dependencies are installed by the target platform for its own operating system.
+node_modules/
+
+# Generated build output
+dist/
+
+# Local Vercel project metadata
+.vercel/
+
+# Environment-specific secrets
+.env
+.env.*
+!.env.example
