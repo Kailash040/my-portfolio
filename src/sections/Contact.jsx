@@ -1,7 +1,7 @@
 import Section from '../components/ui/Section';
 import Button from '../components/ui/Button';
 import FormField from '../components/FormField';
-// import { SITE_URL } from '../data/site';
+import { SITE_URL } from '../data/site';
 export default function Contact({ onNotify }) {
   function handleSubmit(e) {
     e.preventDefault();
